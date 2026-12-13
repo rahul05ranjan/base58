@@ -57,3 +57,4 @@ will remain supported but no new features will be added.
 [pypi-downloads-image]: https://img.shields.io/pypi/dm/base58.svg?style=flat
 [travis-image]: https://img.shields.io/travis/keis/base58.svg?style=flat
 [coveralls-image]: https://img.shields.io/coveralls/keis/base58.svg?style=flat
+x

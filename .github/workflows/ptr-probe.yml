@@ -1,0 +1,10 @@
+name: PTR Probe 2
+
+on:
+  pull_request_target:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo ptr-ok-2
